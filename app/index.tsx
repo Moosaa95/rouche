@@ -8,14 +8,14 @@ export default function Index() {
     const checkAppState = async () => {
       // In a real app, you would check AsyncStorage or secure storage
       // For demo purposes, we'll always redirect to onboarding
-      
+
       setTimeout(() => {
         // Redirect to onboarding for first-time users
         router.replace('/onboarding');
-        
+
         // For returning users who have completed onboarding but not logged in:
         // router.replace('/auth');
-        
+
         // For logged in users:
         // router.replace('/(tabs)');
       }, 1000);
